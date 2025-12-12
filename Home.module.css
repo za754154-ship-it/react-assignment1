@@ -1,0 +1,29 @@
+.BgColor{
+    background-color:  #1ABC9C;
+}
+h1{
+    font-size: 50px;
+}
+span.home::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: white;
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    margin-left: 10px;
+}
+span.home::before{
+content: "";
+width: 80px;
+height: 4px;
+background-color: white;
+position: absolute;
+right: 100%;
+top: 50%;
+margin-right: 10px;
+
+}
+
